@@ -1,7 +1,7 @@
 {
   "name": "mentoria",
   "version": "3.0.0",
-  "description": "Apoia o mentor do pré-work ao relatório: cria o pré-work, prepara cada encontro com evidências, hipóteses e perguntas socráticas, escreve a síntese para a pessoa mentorada e o relatório do processo, com busca no acervo Mentoria.",
+  "description": "Plugin para quem é mentor: cria o pré-work, prepara cada encontro com evidências, hipóteses e perguntas socráticas, escreve a síntese para a pessoa mentorada e o relatório do processo. Já inclui o conector Mentoria, com cerca de 400 resumos de livros e frameworks.",
   "author": {
     "name": "Ronaldo Ramos",
     "url": "https://mcp.ronaldoramos.com"
