@@ -1,6 +1,6 @@
 ---
 name: sintetizar-encontro
-description: Escreve a síntese de um encontro de mentoria para a pessoa mentorada, a partir da transcrição: pontos principais, tarefas até o próximo encontro, perguntas para refletir e material de apoio. Use quando o mentor pedir a síntese, o resumo ou o follow-up de um encontro para enviar à pessoa. Não prepara o próximo encontro nem escreve relatório do processo.
+description: Escreve a síntese de um encontro de mentoria para a pessoa mentorada, a partir da transcrição, com pontos principais, tarefas até o próximo encontro, perguntas para refletir e material de apoio. Use quando o mentor pedir a síntese, o resumo ou o follow-up de um encontro para enviar à pessoa. Não prepara o próximo encontro nem escreve relatório do processo.
 ---
 
 # Sintetizar um encontro para a pessoa mentorada
