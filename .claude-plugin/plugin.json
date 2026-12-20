@@ -1,0 +1,20 @@
+{
+  "name": "mentoria",
+  "version": "3.0.0",
+  "description": "Apoia o mentor do pré-work ao relatório: cria o pré-work, prepara cada encontro com evidências, hipóteses e perguntas socráticas, escreve a síntese para a pessoa mentorada e o relatório do processo, com busca no acervo Mentoria.",
+  "author": {
+    "name": "Ronaldo Ramos",
+    "url": "https://mcp.ronaldoramos.com"
+  },
+  "homepage": "https://mcp.ronaldoramos.com",
+  "repository": "https://github.com/ramos-ronaldo/plugin-mentoria",
+  "license": "MIT",
+  "keywords": [
+    "mentoria",
+    "mentoring",
+    "coaching",
+    "liderança"
+  ],
+  "privacyPolicyUrl": "https://mcp.ronaldoramos.com/privacidade",
+  "icon": ".claude-plugin/icon.png"
+}

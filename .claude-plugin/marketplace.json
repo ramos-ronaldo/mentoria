@@ -1,0 +1,15 @@
+{
+  "name": "mentoria",
+  "owner": {
+    "name": "Ronaldo Ramos",
+    "url": "https://mcp.ronaldoramos.com"
+  },
+  "plugins": [
+    {
+      "name": "mentoria",
+      "source": "./",
+      "description": "Apoia o mentor do pré-work ao relatório do processo, ligado ao acervo Mentoria."
+    }
+  ],
+  "description": "Plugin Mentoria: pré-work, preparação, síntese e relatório do processo de mentoria, ligados ao acervo Mentoria."
+}
