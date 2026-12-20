@@ -13,7 +13,7 @@ O plugin inclui:
 ## Como instalar no Claude Code
 
 ```
-/plugin marketplace add ramos-ronaldo/mentoria
+/plugin marketplace add ramos-ronaldo/plugin-mentoria
 /plugin install mentoria@mentoria
 ```
 
